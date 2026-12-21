@@ -5,7 +5,6 @@
 
 <p>Unlock developer mode in chromebook aarch64 and install packages in crostini penguin environment using:</p>
 <pre>
-
 apt install -y make gcc perl bc bison flex file libssl-dev libelf-dev zstd cpio lld llvm clang build-essential
 </pre>
 
